@@ -16,3 +16,7 @@ To get the styles you will have to use css from CDN. Add following to your HTML.
 
 ## Screenshot
 ![Comfey Debugger](https://user-images.githubusercontent.com/1720245/102349323-729c5800-3fa3-11eb-8de7-13ff5ed543a5.png)
+
+***
+
+Read more on [← Handling multiple apps in Comfey](Handling-multiple-apps) | [Comfey Examples](Examples)
