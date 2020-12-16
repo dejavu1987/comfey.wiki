@@ -15,4 +15,4 @@ The constructor also accepts the debug flag as the second argument.
 Setting debug flag ON will add a Comfey debugger to your screen that allows you to monitor your states.
 ![Comfey Debugger](https://user-images.githubusercontent.com/1720245/102349323-729c5800-3fa3-11eb-8de7-13ff5ed543a5.png)
 
-Read more on [← How to install Comfey](installation), or [How to initialize Comfey State →](Initialize-state)
+Read more on [← How to install Comfey](installation) | [How to initialize Comfey State →](Initialize-state)
