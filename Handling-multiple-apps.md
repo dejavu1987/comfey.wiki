@@ -31,4 +31,6 @@ Example
 })();
 ```
 
+***
+
 Read more about [← Comfey state Watchers](Watch-a-state) | [Comfey Templating →](Templating)
