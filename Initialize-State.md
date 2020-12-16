@@ -23,4 +23,4 @@ In the above example `count` is a getter function which you can call to get the 
 const currentCount = count();
 ```
 
-Read more about [Watchers](Watch-a-state)
+Read more about [Watchers →](Watch-a-state)
