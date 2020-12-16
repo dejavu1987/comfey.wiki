@@ -23,7 +23,8 @@ function countWatcher(newVal, oldVal) {
 	}
 }
 ```
-
+The above example alerts user whenever the counter value has changed to certain values. You can use `oldValue` and or `newValue`.
+ 
 ***
 
 Read more about [How to handle multiple Comfey Apps →](Handling-multiple-apps)
