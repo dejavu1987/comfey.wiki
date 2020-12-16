@@ -1,8 +1,8 @@
-* [Features](features)
-* [Install](install)
-* [Initialize component](initialize-component)
-* Initialize state
-* Watch
+* [Features](Features)
+* [Installation](Installation)
+* [Initialize component](Initialize-component)
+* [Initialize state](Initialize-state) 
+* [Watch a state](Watch-a-state)
 * Multi Apps
 * Templating
   * Bind state value to an element
