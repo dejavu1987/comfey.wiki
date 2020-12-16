@@ -20,3 +20,5 @@ If you are curious [Why you need Comfey](Why-comfey)
   * Counter - CodeSandbox
   * Comfey - Pokemon buddy game
   * Multi level navigation
+
+Read more on [Comfey Features](Features)
