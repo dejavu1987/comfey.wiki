@@ -9,7 +9,7 @@
   * Visibility
   * Class
   * Bind attributes
-* Examples
+* [Examples](examples)
   * Counter Example
   * Counter - CodeSandbox
   * Comfey - Pokemon buddy game
