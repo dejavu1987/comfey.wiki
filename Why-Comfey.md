@@ -51,3 +51,5 @@ Read more about [Templating](Templating)
 
 ## Still why Comfey and not React?
 Comfey is designed to be as compact and lightweight as possible still offering features that will help you in most practical use cases, without having to deal with huge frameworks. This project came into existence for this sole purpose and it will stay the same. If you are going to build an SPA or a very complex JavaScript application, you will need a framework like React, Vue, or Angular. If you are writing components for traditional sites, Comfey will make your vanilla js comfier.
+
+Convinced? Get started by Reading [Comfey Quick start guide](Quick-start)
