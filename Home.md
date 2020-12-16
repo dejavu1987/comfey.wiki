@@ -46,6 +46,12 @@ backLink.addEventListener('click', function backLinkClick(e) {
     setCurrentNavPage('');
   });
 ```
+That is all the javaScript needed, DOM manipulation is abstracted in Comfey. All you have to do is add some HTML data attributes as required.
+```html
+<div data-bind="currentNavPage"></div>
+<div class="language-switcher" data-bind-hidden="currentNavPage">
+```
+Read more about [Templating](Templating)
 
 ## Table of Content
 
