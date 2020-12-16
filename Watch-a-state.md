@@ -5,3 +5,5 @@ function countWatcher(newVal, oldVal, stateName) {
   // Do something when value of count state changes
 }
 ```
+
+Read more about [How to use multiple Comfey Apps →](Multiple-apps)
