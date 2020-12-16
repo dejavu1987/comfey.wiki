@@ -3,8 +3,8 @@
 * [Initialize component](Initialize-component)
 * [Initialize state](Initialize-state) 
 * [Watch a state](Watch-a-state)
-* Multi Apps
-* Templating
+* [Handling multiple apps](Handling-multiple-apps)
+* [Templating](Templating)
   * Bind state value to an element
   * Visibility
   * Class
