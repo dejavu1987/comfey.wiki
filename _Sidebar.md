@@ -1,6 +1,6 @@
-* Features
-* Install
-* Initialize component
+* [Features](features)
+* [Install](install)
+* [Initialize component](initialize-component)
 * Initialize state
 * Watch
 * Multi Apps
