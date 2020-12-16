@@ -1,3 +1,4 @@
+* Features
 * Install
 * Initialize component
 * Initialize state
