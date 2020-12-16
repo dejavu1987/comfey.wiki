@@ -79,7 +79,7 @@ btnDecrement.addEventListener('click', () => {
 
 ### Multi level navigation
 
-[Comfey Example - Multi level Navigation](https://user-images.githubusercontent.com/1720245/102349323-729c5800-3fa3-11eb-8de7-13ff5ed543a5.png)
+![Comfey Example - Multi level Navigation](https://user-images.githubusercontent.com/1720245/102349323-729c5800-3fa3-11eb-8de7-13ff5ed543a5.png)
 
 [Codesandbox](https://codesandbox.io/s/h1jjx)
 
