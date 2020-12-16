@@ -28,3 +28,5 @@ Example
   }, 1000);
 })();
 ```
+
+Read more about [← Comfey state Watchers](Watch-a-state)
