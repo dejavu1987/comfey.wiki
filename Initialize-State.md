@@ -17,3 +17,10 @@ Example:
 ```js
 const [count, setCount] = app.useState('count', 3, countWatcher);
 ```
+
+In the above example `count` is a getter function which you can call to get the current state of count.
+```js
+const currentCount = count();
+```
+
+Read more about [Watchers](Watch-a-state)
