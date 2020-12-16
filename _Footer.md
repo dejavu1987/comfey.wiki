@@ -1,4 +1,4 @@
-[Home](./)
-[NPM](https://www.npmjs.com/package/comfey)
+[Home](./) | [NPM](https://www.npmjs.com/package/comfey)
+
 
 2020 Comfey
