@@ -23,4 +23,7 @@ In the above example `count` is a getter function which you can call to get the 
 const currentCount = count();
 ```
 
+***
+
+
 Read more about [← How to initialize a Comfey Component](Initialize-component) | [Comfey state Watchers →](Watch-a-state)
