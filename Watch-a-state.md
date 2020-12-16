@@ -6,6 +6,23 @@ function countWatcher(newVal, oldVal, stateName) {
 }
 ```
 
+### Example
+
+```js
+function countWatcher(newVal, oldVal) {
+	if (newVal > 100) {
+		alert("The counter value has exceeded 100!");
+	}
+
+	if (newVal < 0) {
+		alert("The counter value has gone negative!");
+	}
+
+	if (oldVal === 50 && newVal === 51) {
+		alert("You are half way there.");
+	}
+}
+```
 
 ***
 
