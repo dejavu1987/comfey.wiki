@@ -2,8 +2,11 @@ Welcome to the comfey wiki!
 
 Comfey is a tiny data-binding library inspired by React hook useState. Comfey helps you manage states in your vanilla JavaScript project. States helps you keep your JavaScript code uncluttered and manageable.
 
-Traditionally or even today, if we are developing features using vanilla Javascript, we follow event-based but imperative approach. 
-A typical 
+Traditionally or even today, if we are developing features using vanilla Javascript, we follow an event-based, imperative approach. 
+Typical flow follows following pattern:
+1. Listen to an event
+2. Do action (May have some calculation/variable changes etc)
+3. Update DOM 
 
 ```js
 OnDocReady: hideMenu();
