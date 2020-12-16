@@ -24,6 +24,28 @@ OnBackClick:
   showFooterMenu();
 OnCloseClick: hideMenu();
 ``` 
+The advantage of the above code is, it is simple to follow along. But as the complexity increase, it becomes more and more cluttered.
+
+The same application can be much more intuitive and clean with states. In a Comfey application, a typical flow will look like this:
+1. Initialize states
+2. Define actions (Click handlers etc) that will be responsible for state changes.
+3. DOM updates itself for every state change.
+
+Example 
+```js
+
+// Initialize state
+const [, setCurrentNavPage] = comfey.useState('currentNavPage', '');
+
+for (const link of linkWithSubMenu) {
+    link.addEventListener('click', function menuItemClick() {
+      setCurrentNavPage(link.textContent);
+    });
+}
+backLink.addEventListener('click', function backLinkClick(e) {
+    setCurrentNavPage('');
+  });
+```
 
 ## Table of Content
 
