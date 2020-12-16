@@ -8,10 +8,10 @@
 * [Watch a state](Watch-a-state)
 * [Handling multiple apps](Handling-multiple-apps)
 * [Templating](Templating)
-  * Bind state value to an element
-  * Visibility
-  * Class
-  * Bind attributes
+  * [Bind state value to an element](Templating#bind-state-value-to-an-element)
+  * [Visibility](Templating#visibility)
+  * [Class](Templating#class)
+  * [Bind attributes](Templating#bind-attributes)
 * [Examples](examples)
   * Counter Example
   * Counter - CodeSandbox
