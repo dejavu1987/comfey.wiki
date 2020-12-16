@@ -16,4 +16,6 @@ Use CDN [![](https://data.jsdelivr.com/v1/package/npm/comfey/badge)](https://www
 <script src="https://cdn.jsdelivr.net/npm/comfey@1.6.0/index.min.js"></script>
 ```
 
-Read more about [← Comfey Features](features) or [How to initialize a Comfey Component →](Initialize-component)
+Read more about 
+[← Comfey Features](features) or 
+[How to initialize a Comfey Component →](Initialize-component)
