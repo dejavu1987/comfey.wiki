@@ -80,3 +80,7 @@ btnDecrement.addEventListener('click', () => {
 ### Multi level navigation
 
 [Codesandbox](https://codesandbox.io/s/h1jjx)
+
+***
+
+Read more on [← Comfey Templating](Templating) | [Author's Blog](https://anilmaharjan.com.np)
