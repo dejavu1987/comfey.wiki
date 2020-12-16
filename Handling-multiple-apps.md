@@ -10,18 +10,20 @@ Example
 ```js
 // scoped code blocks can use same getters / setters, etc names if desired.
 // name uniquely if needs to be in the same scope
+// PrimaryMenu app will take care of primary menu
 (() => {
-  const app = new Comfey(document.getElementById('app1'), COMFEY_DEBUG);
-  const [, setActive] = app.useState('stateActive', false);
+  const primaryMenu = new Comfey(document.getElementById('primary-menu'), COMFEY_DEBUG);
+  const [, setActive] = primaryMenu.useState('stateActive', false);
 
   setInterval(() => {
     setActive(Math.random() > 0.5);
   }, 1000);
 })();
-
+// SecondaryMenu app will take care of secondary menu
+// Note the closure.
 (() => {
-  const app = new Comfey(document.getElementById('app2'), COMFEY_DEBUG);
-  const [, setActive] = app.useState('stateActive', false);
+  const secondaryMenu = new Comfey(document.getElementById('secondary-menu'), COMFEY_DEBUG);
+  const [, setActive] = secondaryMenu.useState('stateActive', false);
 
   setInterval(() => {
     setActive(Math.random() > 0.5);
