@@ -6,4 +6,4 @@ function countWatcher(newVal, oldVal, stateName) {
 }
 ```
 
-Read more about [How to use multiple Comfey Apps →](Multiple-apps)
+Read more about [How to handle multiple Comfey Apps →](Handling-multiple-apps)
