@@ -42,3 +42,7 @@ Example:
 means, a dynamic attribute will be added to the HTML element when the state `count` has a value, the attribute added will be `style` attribute and the value for the style attribute will be
 
 `font-size: <StateValue>rem`
+
+***
+
+Read more on [← Handling multiple apps in Comfey](Handling-multiple-apps) | [Comfey Examples](Examples)
