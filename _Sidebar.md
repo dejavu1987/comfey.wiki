@@ -13,8 +13,8 @@
   * [Class](Templating#class)
   * [Bind attributes](Templating#bind-attributes)
 * [Examples](examples)
-  * Counter Example
-  * Counter - CodeSandbox
-  * Comfey - Pokemon buddy game
-  * Multi level navigation
+  * [Counter Example](examples#counter-example)
+  * [Counter - CodeSandbox](examples#counter---codesandbox)
+  * [Comfey - Pokemon buddy game](examples#comfey---pokemon-buddy-game)
+  * [Multi level navigation](examples#multi-level-navigation)
 * [Debug](Debug)
