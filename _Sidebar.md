@@ -1,6 +1,7 @@
 * [Home](./)
 * [Why Comfey?](Why-comfey)
 * [Features](Features)
+* [Quick start](Quick-start)
 * [Installation](Installation)
 * [Initialize component](Initialize-component)
 * [Initialize state](Initialize-state) 
